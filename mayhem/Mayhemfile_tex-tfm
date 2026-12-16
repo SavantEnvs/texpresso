@@ -1,0 +1,9 @@
+project: savantenvs/texpresso
+target: tex-tfm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tex-tfm/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tex_tfm
+    libfuzzer: true
+    timeout: 10

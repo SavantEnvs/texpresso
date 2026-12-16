@@ -1,0 +1,6 @@
+(input-file 1 "./simple.tex")
+(input-file 2 "/usr/share/texmf/article.cls")
+pages=2 inputs=2
+page 0: bop=152 eop=416
+page 1: bop=419 eop=506
+forward: found=0 page=-1 x=0 y=0

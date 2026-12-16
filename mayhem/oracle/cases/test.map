@@ -1,0 +1,4 @@
+% font map
+cmr10 CMR10 <cmr10.pfb
+cmbx12 CMBX12 "TeXBase1Encoding ReEncodeFont" <8r.enc <cmbx12.pfb
+ptmr8r Times-Roman "TeXBase1Encoding ReEncodeFont" <8r.enc

@@ -1,0 +1,9 @@
+project: savantenvs/texpresso
+target: tex-fontmap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tex-fontmap/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tex_fontmap
+    libfuzzer: true
+    timeout: 10

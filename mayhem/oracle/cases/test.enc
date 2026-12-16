@@ -1,0 +1,6 @@
+% sample encoding vector
+/TestEncoding [
+/.notdef /grave /acute
+/A /B /C % comment in the middle
+/Odieresis
+] def

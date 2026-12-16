@@ -1,0 +1,7 @@
+["open", "a.tex", "héllo"]
+["close", "a.tex"]
+["change", "a.tex", 3, 2, "XY"]
+["theme", [1, 0.5, 0], [0, 0, 1]]
+["synctex-forward", "c.tex", 42]
+["stay-on-top", false]
+["previous-page"]

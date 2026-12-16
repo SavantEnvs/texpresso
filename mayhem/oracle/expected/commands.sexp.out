@@ -1,0 +1,14 @@
+open path=a.tex length=11 base64=0 data=hello
+world
+open path=b.tex length=8 base64=1 data=aGVsbG8=
+close path=a.tex
+change path=a.tex base=0 length=2 data=XY offset=3 remove=2
+change path=a.tex base=1 length=5 data=line
+ offset=1 remove=1
+change path=a.tex base=2 length=3 data=rep range=1:2-3:4
+theme bg=1.00,0.50,0.00 fg=0.00,0.00,1.00
+move-window 10.0 20.0 300.0 400.0
+stay-on-top 1
+synctex-forward path=c.tex line=42
+tag 5
+invalid

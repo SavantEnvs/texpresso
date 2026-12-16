@@ -1,0 +1,4 @@
+cmr10: ps=CMR10 enc=- file=cmr10.pfb snippet=-
+cmbx12: ps=CMBX12 enc=8r.enc file=cmbx12.pfb snippet=TeXBase1Encoding ReEncodeFont
+ptmr8r: ps=Times-Roman enc=8r.enc file=- snippet=TeXBase1Encoding ReEncodeFont
+missing: (none)

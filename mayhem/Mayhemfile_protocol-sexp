@@ -1,0 +1,9 @@
+project: savantenvs/texpresso
+target: protocol-sexp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/protocol-sexp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_protocol_sexp
+    libfuzzer: true
+    timeout: 10

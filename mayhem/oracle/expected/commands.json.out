@@ -1,0 +1,7 @@
+open path=a.tex length=6 base64=0 data=héllo
+close path=a.tex
+change path=a.tex base=0 length=2 data=XY offset=3 remove=2
+theme bg=1.00,0.50,0.00 fg=0.00,0.00,1.00
+synctex-forward path=c.tex line=42
+stay-on-top 0
+tag 4
